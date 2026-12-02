@@ -1,11 +1,11 @@
 {
-    "name": "ilham_portfolio",
-    "short_name": "ilham_portfolio",
+    "name": "Ilham Mustaqeem — Portfolio",
+    "short_name": "Ilham M.",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#222222",
+    "theme_color": "#222222",
+    "description": "Portfolio of Ilham Mustaqeem, software developer and founder of PesanHub.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

@@ -93,6 +93,8 @@ class PortfolioHomePage extends StatefulWidget {
 class _PortfolioHomePageState extends State<PortfolioHomePage> {
   final ScrollController _scrollController = ScrollController();
   final GlobalKey _aboutKey = GlobalKey();
+  // Set to true to show the About / Background section again.
+  static const bool _showAboutSection = false;
   final GlobalKey _skillsKey = GlobalKey();
   final GlobalKey _educationKey = GlobalKey();
   final GlobalKey _projectsKey = GlobalKey();
@@ -133,7 +135,7 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
             // In-page text navigation
             SiteNav(
               items: [
-                SiteNavItem(label: 'About', onTap: () => _scrollToSection(_aboutKey)),
+                if (_showAboutSection) SiteNavItem(label: 'About', onTap: () => _scrollToSection(_aboutKey)),
                 SiteNavItem(label: 'Skills', onTap: () => _scrollToSection(_skillsKey)),
                 SiteNavItem(label: 'Education', onTap: () => _scrollToSection(_educationKey)),
                 SiteNavItem(label: 'Projects', onTap: () => _scrollToSection(_projectsKey)),
@@ -235,7 +237,8 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
               ),
             ),
 
-            // About
+            // About (hidden while _showAboutSection is false)
+            if (_showAboutSection) ...[
             ContentContainer(
               key: _aboutKey,
               verticalPadding: const EdgeInsets.only(bottom: 36),
@@ -270,6 +273,7 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
               ),
             ),
             const ContentContainer(child: ThinDivider(padding: EdgeInsets.zero)),
+            ],
 
             // Skills
             ContentContainer(
@@ -279,7 +283,7 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const EditorialSectionHeader(
-                    number: '02',
+                    number: '01',
                     title: 'SKILLS',
                     jpLabel: '技術',
                   ),
@@ -335,7 +339,7 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const EditorialSectionHeader(
-                    number: '03',
+                    number: '02',
                     title: 'EDUCATION',
                     jpLabel: '学歴',
                   ),
@@ -361,7 +365,7 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const EditorialSectionHeader(
-                    number: '04',
+                    number: '03',
                     title: 'PROJECTS',
                     jpLabel: '作品',
                   ),
@@ -405,7 +409,7 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const EditorialSectionHeader(
-                    number: '05',
+                    number: '04',
                     title: 'CONTACT',
                     jpLabel: '連絡先',
                   ),
