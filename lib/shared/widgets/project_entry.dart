@@ -102,7 +102,7 @@ class ProjectEntry extends StatelessWidget {
                           demoUrl!.isNotEmpty)
                         const SizedBox(width: 18),
                       if (demoUrl != null && demoUrl!.isNotEmpty)
-                        _ProjectLink(label: 'Demo', url: demoUrl!),
+                        _ProjectLink(label: 'Visit Site', url: demoUrl!),
                     ],
                   ),
                 ],

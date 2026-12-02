@@ -10,6 +10,17 @@ final List<Education> education = [
 
 final List<Project> projects = [
   const Project(
+    title: 'PesanHub — Order Link & Dashboard for Small Shops',
+    technologies: 'SaaS • Full-Stack Web App • Founder & Developer',
+    description:
+        'My first SaaS product. PesanHub gives home businesses, stalls and small teams in Malaysia one shareable order link '
+        'instead of taking orders through chat and screenshots. Customers order without an account and track their status, '
+        'while the shop manages orders, deposits, stock, delivery fees, time-slot bookings and coupons from a single dashboard. '
+        'Bilingual (Bahasa Malaysia & English), with tiered monthly plans.',
+    achievement: 'Pilot launch with first shops — January 2027',
+    demoUrl: 'https://pesanhubapp.com/',
+  ),
+  const Project(
     title: 'Vegetable Crop Type Recommendation',
     technologies: 'Flutter • Python • Scikit-Learn • Flask',
     description: 'Hybrid mobile + ML backend for crop type recommendation and price prediction.',

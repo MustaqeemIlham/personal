@@ -123,8 +123,8 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
             EditorialHeader(
               handle: 'NOMADMUSTAQEEM',
               name: 'Ilham Mustaqeem',
-              subtitle: 'AI & Software Developer',
-              statusLine: 'AI Developer • Open to projects',
+              subtitle: 'Software Developer · Founder of PesanHub',
+              statusLine: 'Available for freelance & contract projects',
               onPortfolioTap: () {},
               onPersonalTap: () {
                 Navigator.pushNamed(context, '/personal');
@@ -152,7 +152,7 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          'Hi, the name\'s',
+                          'Hello, I\'m',
                           style: GoogleFonts.notoSansJp(
                             fontSize: 14,
                             color: AppColors.textSecondary,
@@ -175,37 +175,12 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
                           child: AnimatedTextKit(
                             animatedTexts: [
                               TypewriterAnimatedText(
-                                'AI & Software Developer',
+                                'Software Developer',
                                 textStyle: GoogleFonts.notoSansJp(fontSize: 15, color: AppColors.textSecondary, fontWeight: FontWeight.w600),
                                 speed: const Duration(milliseconds: 100),
                               ),
                               TypewriterAnimatedText(
-                                'Try Every Sport',
-                                textStyle: GoogleFonts.notoSansJp(fontSize: 15, color: AppColors.textSecondary, fontWeight: FontWeight.w600),
-                                speed: const Duration(milliseconds: 100),
-                              ),
-                              TypewriterAnimatedText(
-                                'Big Fan of Money',
-                                textStyle: GoogleFonts.notoSansJp(fontSize: 15, color: AppColors.textSecondary, fontWeight: FontWeight.w600),
-                                speed: const Duration(milliseconds: 100),
-                              ),
-                              TypewriterAnimatedText(
-                                'Bikepacking & Backpacking Explorer',
-                                textStyle: GoogleFonts.notoSansJp(fontSize: 15, color: AppColors.textSecondary, fontWeight: FontWeight.w600),
-                                speed: const Duration(milliseconds: 100),
-                              ),
-                              TypewriterAnimatedText(
-                                'Solo Travel',
-                                textStyle: GoogleFonts.notoSansJp(fontSize: 15, color: AppColors.textSecondary, fontWeight: FontWeight.w600),
-                                speed: const Duration(milliseconds: 100),
-                              ),
-                              TypewriterAnimatedText(
-                                'Runner & Trail Runner',
-                                textStyle: GoogleFonts.notoSansJp(fontSize: 15, color: AppColors.textSecondary, fontWeight: FontWeight.w600),
-                                speed: const Duration(milliseconds: 100),
-                              ),
-                              TypewriterAnimatedText(
-                                'Surfing Adventurer',
+                                'Founder of PesanHub',
                                 textStyle: GoogleFonts.notoSansJp(fontSize: 15, color: AppColors.textSecondary, fontWeight: FontWeight.w600),
                                 speed: const Duration(milliseconds: 100),
                               ),
@@ -215,7 +190,12 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
                                 speed: const Duration(milliseconds: 100),
                               ),
                               TypewriterAnimatedText(
-                                'Data Analytics Enthusiast',
+                                'Backend & Cloud Developer',
+                                textStyle: GoogleFonts.notoSansJp(fontSize: 15, color: AppColors.textSecondary, fontWeight: FontWeight.w600),
+                                speed: const Duration(milliseconds: 100),
+                              ),
+                              TypewriterAnimatedText(
+                                'AI & Data Enthusiast',
                                 textStyle: GoogleFonts.notoSansJp(fontSize: 15, color: AppColors.textSecondary, fontWeight: FontWeight.w600),
                                 speed: const Duration(milliseconds: 100),
                               ),
@@ -273,16 +253,21 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
                   ),
                   const SizedBox(height: 20),
                   Text(
-                    'Here is a little background',
+                    'Background',
                     style: GoogleFonts.notoSerifJp(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.charcoal),
                   ),
                   const SizedBox(height: 14),
                   Text(
-                    'Hey 👋🏼 Im Ilham, a tech guy based in Malaysia whos kinda obsessed with AI, coding, and building random ideas that pop into my head at 1AM.'
-                    ' Outside of class, Im working on side projects, or exploring new tech I randomly decided to learn that week. I enjoy building things that actually work (and debugging them 47 times after).'
-                    ' When Im not behind a screen, Im usually out doing something active such as solo traveling, biking, running, or trying literally any sport at least once. Im always down to try new things. Comfort zone? We dont know her.'
-                    ' I like learning, growing, and challenging myself whether thats in tech, fitness, or life in general.'
-                    ' If you are curious about what I have been doing lately, you can always check out my personal site 😉',
+                    'I\'m Ilham, a software developer based in Kuala Lumpur, Malaysia, and a graduate in Information Systems Engineering '
+                    '(Intelligent System Engineering) from Universiti Teknologi MARA. I build mobile and web applications end to end, from '
+                    'backend APIs and cloud deployment to the interface people actually use.'
+                    '\n\nI am the founder and developer of PesanHub, my first SaaS product: an order link and dashboard that helps small shops '
+                    'in Malaysia take orders without the chaos of chat screenshots. It launches with its first pilot shops in January 2027. '
+                    'Building it has taught me to think beyond code, about real users, pricing, and shipping something people pay for.'
+                    '\n\nMy background spans Flutter, Python, Java, REST APIs, AWS and machine learning. I care about building software that is '
+                    'practical, reliable and easy to use.'
+                    '\n\nI am currently open to freelance and contract work. If you have a product idea, an internal tool, or an app you need built, '
+                    'I would be glad to hear about it. For life outside of work, take a look at my personal page.',
                     style: GoogleFonts.notoSansJp(fontSize: 13.5, color: AppColors.textSecondary, height: 1.8),
                   ),
                 ],
@@ -430,7 +415,8 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
                   ),
                   const SizedBox(height: 16),
                   Text(
-                    'I have got just what you need. Lets talk.',
+                    'Open for projects. Whether it is a mobile app, a web platform, a SaaS product or an internal tool, '
+                    'I can help take it from idea to launch. Reach out and let\'s talk about what you want to build.',
                     style: GoogleFonts.notoSansJp(fontSize: 13.5, color: AppColors.textSecondary),
                   ),
                   const SizedBox(height: 20),
@@ -459,7 +445,7 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
               ),
             ),
 
-            const SiteFooter(copyrightText: '© 2025 Ilham Mustaqeem. All rights reserved.'),
+            const SiteFooter(copyrightText: '© 2026 Ilham Mustaqeem. All rights reserved.'),
           ],
         ),
       ),
@@ -645,7 +631,7 @@ class _PersonalSitePageState extends State<PersonalSitePage> {
                       _MetaLine(label: 'Languages', value: 'Malay (Native), English (Intermediate), German (Basic)'),
                       _MetaLine(label: 'Roots', value: '🇲🇾 Selangor, Malaysia | 🇹🇭 Kanchanaburi, Thailand'),
                       _MetaLine(label: 'Education', value: 'BIS Intelligent System Engineering, UiTM'),
-                      _MetaLine(label: 'Current Role', value: 'None (Looking for Internship Position)'),
+                      _MetaLine(label: 'Current Role', value: 'Software Developer · Founder of PesanHub'),
                       _MetaLine(label: 'Passions', value: 'Technology, Travel'),
                       _MetaLine(label: 'Hobbies', value: 'Anything got me sweat'),
                     ],
@@ -914,7 +900,7 @@ class _PersonalSitePageState extends State<PersonalSitePage> {
           ),
         ),
 
-            const SiteFooter(copyrightText: '© 2025 Ilham Mustaqeem. All rights reserved.'),
+            const SiteFooter(copyrightText: '© 2026 Ilham Mustaqeem. All rights reserved.'),
           ],
         ),
       ),
