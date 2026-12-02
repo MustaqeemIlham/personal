@@ -11,12 +11,15 @@ final List<Education> education = [
 final List<Project> projects = [
   const Project(
     title: 'PesanHub — Order Link & Dashboard for Small Shops',
-    technologies: 'SaaS • Full-Stack Web App • Founder & Developer',
+    technologies:
+        'Java 21 • Spring Boot • Flutter Web • PostgreSQL • Redis • Docker • DigitalOcean • Cloudflare (R2, Tunnel) • Resend • Grafana • ToyyibPay',
     description:
         'My first SaaS product. PesanHub gives home businesses, stalls and small teams in Malaysia one shareable order link '
         'instead of taking orders through chat and screenshots. Customers order without an account and track their status, '
         'while the shop manages orders, deposits, stock, delivery fees, time-slot bookings and coupons from a single dashboard. '
-        'Bilingual (Bahasa Malaysia & English), with tiered monthly plans.',
+        'Bilingual (Bahasa Malaysia & English), with tiered monthly plans. '
+        'Designed, built and deployed end to end: a Spring Boot API with Flyway-managed PostgreSQL, a Flutter Web dashboard, '
+        'containerised deployment with automated backups, monitoring and integration tests on Testcontainers.',
     achievement: 'Pilot launch with first shops — January 2027',
     demoUrl: 'https://pesanhubapp.com/',
   ),

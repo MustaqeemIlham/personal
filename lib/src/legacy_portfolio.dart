@@ -213,10 +213,6 @@ class _PortfolioHomePageState extends State<PortfolioHomePage> {
                           children: [
                             SocialIconButton(icon: FontAwesomeIcons.github, url: 'https://github.com/ilham-mustaqeem', color: const Color(0xFF1F2937)),
                             SocialIconButton(icon: FontAwesomeIcons.linkedin, url: 'https://www.linkedin.com/in/ilham-mustaqeem-130797269/', color: const Color(0xFF2563EB)),
-                            SocialIconButton(icon: FontAwesomeIcons.instagram, url: 'https://www.instagram.com/mustaqeyym?igsh=MTNrZDM3NjB5ZTZzZg%3D%3D&utm_source=qr', color: const Color(0xFFE4405F)),
-                            SocialIconButton(icon: FontAwesomeIcons.youtube, url: 'https://youtube.com/@mustnomad?si=sXfdFmEkofJTcfQh', color: const Color(0xFFFF0000)),
-                            SocialIconButton(icon: FontAwesomeIcons.threads, url: 'https://www.threads.com/@mustaqeyym?igshid=NTc4MTIwNjQ2YQ==', color: const Color(0xFF000000)),
-                            SocialIconButton(icon: FontAwesomeIcons.tiktok, url: 'https://www.tiktok.com/@.mqym?_r=1&_t=ZS-94IAjzgPl3d', color: const Color(0xFF000000)),
                             SocialIconButton(icon: FontAwesomeIcons.envelope, url: 'mailto:ilhammustaqeem8@gmail.com', color: const Color(0xFF1F2937)),
                           ],
                         ),
